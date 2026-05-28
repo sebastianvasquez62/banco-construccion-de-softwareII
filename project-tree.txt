@@ -1,0 +1,136 @@
+Listado de rutas de carpetas para el volumen Windows-SSD
+El número de serie del volumen es 0000004E 30E8:472E
+C:.
+|   project-tree.txt
+|   
+\---gestionbanco-domain
+    |   README.md
+    |   
+    \---src
+        \---main
+            \---java
+                \---com
+                    \---example
+                        \---gestionbanco
+                            \---domain
+                                +---exceptions
+                                |       BusinessException.java
+                                |       
+                                +---models
+                                |   +---account
+                                |   |       BankAccount.java
+                                |   |       
+                                |   +---audit
+                                |   |       AuditRecord.java
+                                |   |       
+                                |   +---enums
+                                |   |       AccountStatus.java
+                                |   |       AccountType.java
+                                |   |       Currency.java
+                                |   |       CustomerStatus.java
+                                |   |       LoanStatus.java
+                                |   |       LoanType.java
+                                |   |       OperationType.java
+                                |   |       ProductCategory.java
+                                |   |       SystemRole.java
+                                |   |       TransferStatus.java
+                                |   |       UserStatus.java
+                                |   |       
+                                |   +---loan
+                                |   |       Loan.java
+                                |   |       
+                                |   +---person
+                                |   |       BusinessCustomer.java
+                                |   |       Customer.java
+                                |   |       IndividualCustomer.java
+                                |   |       
+                                |   +---product
+                                |   |       BankingProduct.java
+                                |   |       
+                                |   +---transfer
+                                |   |       Transfer.java
+                                |   |       
+                                |   \---user
+                                |           User.java
+                                |           
+                                +---ports
+                                |   +---in
+                                |   |   +---account
+                                |   |   |       CreateBankAccountUseCase.java
+                                |   |   |       DepositUseCase.java
+                                |   |   |       FindBankAccountUseCase.java
+                                |   |   |       WithdrawUseCase.java
+                                |   |   |       
+                                |   |   +---audit
+                                |   |   |       FindAuditUseCase.java
+                                |   |   |       RegisterAuditUseCase.java
+                                |   |   |       
+                                |   |   +---customer
+                                |   |   |       CreateCustomerUseCase.java
+                                |   |   |       FindCustomerUseCase.java
+                                |   |   |       UpdateCustomerUseCase.java
+                                |   |   |       
+                                |   |   +---loan
+                                |   |   |       ApproveLoanUseCase.java
+                                |   |   |       DisburseLoanUseCase.java
+                                |   |   |       FindLoanUseCase.java
+                                |   |   |       RejectLoanUseCase.java
+                                |   |   |       RequestLoanUseCase.java
+                                |   |   |       
+                                |   |   +---transfer
+                                |   |   |       ApproveTransferUseCase.java
+                                |   |   |       CreateTransferUseCase.java
+                                |   |   |       ExpireTransferUseCase.java
+                                |   |   |       FindTransferUseCase.java
+                                |   |   |       RejectTransferUseCase.java
+                                |   |   |       
+                                |   |   \---user
+                                |   |           AuthenticateUserUseCase.java
+                                |   |           ChangePasswordUseCase.java
+                                |   |           CreateUserUseCase.java
+                                |   |           FindUserUseCase.java
+                                |   |           
+                                |   \---out
+                                |           AuditPort.java
+                                |           BankAccountPort.java
+                                |           CustomerPort.java
+                                |           LoanPort.java
+                                |           TransferPort.java
+                                |           UserPort.java
+                                |           
+                                \---services
+                                    +---account
+                                    |       CreateBankAccount.java
+                                    |       DepositToAccount.java
+                                    |       FindBankAccount.java
+                                    |       WithdrawFromAccount.java
+                                    |       
+                                    +---audit
+                                    |       FindAuditRecord.java
+                                    |       RegisterAuditRecord.java
+                                    |       
+                                    +---customer
+                                    |       CreateCustomer.java
+                                    |       FindCustomer.java
+                                    |       UpdateCustomer.java
+                                    |       
+                                    +---loan
+                                    |       ApproveLoan.java
+                                    |       DisburseLoan.java
+                                    |       FindLoan.java
+                                    |       RejectLoan.java
+                                    |       RequestLoan.java
+                                    |       
+                                    +---transfer
+                                    |       ApproveTransfer.java
+                                    |       CreateTransfer.java
+                                    |       ExpireTransfer.java
+                                    |       FindTransfer.java
+                                    |       RejectTransfer.java
+                                    |       
+                                    \---user
+                                            AuthenticateUser.java
+                                            ChangePassword.java
+                                            CreateUser.java
+                                            FindUser.java
+                                            
